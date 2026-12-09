@@ -32,6 +32,8 @@ app.use(
       "http://localhost:5173",
       "https://typhoid-prediction-78tj.onrender.com",
     ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"], // <-- THE FIX
     credentials: false,
   }),
 );
